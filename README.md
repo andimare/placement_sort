@@ -105,6 +105,17 @@ O(n + k)
 
 ---
 
+## 🧪 Versioning
+
+- **v1.0.0** — Initial stable release with full documentation
+
+Future versions may include:
+- Range-aware optimizations
+- Fallback strategies for sparse data
+- Generic key extraction support
+
+---
+
 ## 📄 License
 
 MIT License
